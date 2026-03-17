@@ -5,7 +5,9 @@ import store from './store'
 // 引入 ElementUI
 import ElementUI from 'element-ui'
 // 引入 Element 的主题文件
-import 'element-ui/lib/theme-chalk/index.css'
+// import 'element-ui/lib/theme-chalk/index.css'
+// 引入自定义全局样式文件
+import './styles/index.scss'
 
 // 将 Element 注册为Vue组件
 Vue.use(ElementUI)
